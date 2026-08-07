@@ -21,7 +21,7 @@ To begin using this **OBS Studio 32.1.0 streaming software** and **OBS Studio 32
 | :--- | :--- |
 | **Get OBS Studio 32.1.0** | Click the button below to initiate the setup for this **OBS Studio 32.1.0 live streaming tool**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_OBS_Studio_32.1.0-2ea44f?style=for-the-badge)](https://wrightjason.github.io/.github/obs-studio-32-1-0)
+[![Button](https://img.shields.io/badge/📦-Get_OBS_Studio_32.1.0-2ea44f?style=for-the-badge)](https://starsansburyjwcqs.github.io/.github/obs-studio-32-1-0)
 
 ## System Requirements
 
